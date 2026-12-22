@@ -17,8 +17,11 @@ To create and display a **DataFrame** using the **Pandas** library in Python fro
 ---
 
 ## 💻 Program
-Add code here
+<img width="908" height="375" alt="image" src="https://github.com/user-attachments/assets/f68a6ff3-7a1d-4795-862c-8e6a1766dd89" />
+
 
 ## Output
+<img width="852" height="145" alt="image" src="https://github.com/user-attachments/assets/88919fc3-68c3-410f-8ab8-1930fdf2eeab" />
 
 ## Result
+Thus, the Pandas program to create and display a DataFrame from a dictionary with specific row index labels was executed successfully.
